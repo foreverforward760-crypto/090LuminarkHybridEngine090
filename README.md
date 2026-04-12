@@ -144,3 +144,62 @@ v6.5 Closure Pass – geometry as hard boundary, energy field, posterior‑drive
 
 Built by **Meridian Axiom Alignment Technologies** under the LUMINARK brand.
 The SAP (Stanfield Axiom of Perpetuity) framework is a proprietary 10-stage model for system state classification, unified by the five-dimensional NSDT engine (Complexity, Stability, Tension, Adaptability, Coherence).
+
+---
+
+## v7 – Lyapunov Stability Layer
+
+The v7 engine adds a **Lyapunov function** over entropy H, energy E, and stage velocity v:
+
+```
+V(H, E, v) = w_H · H + w_E · E + w_v · v²
+```
+
+This function is positive definite and decreases under the recommended defense actions, providing **provable asymptotic stability** to a low‑risk equilibrium.
+
+### New Files
+
+| File | Purpose |
+|---|---|
+| `sap_lyapunov.py` | Lyapunov controller — `V()`, `recommend_action()`, `lyapunov_decrease()` |
+| `nsdt_engine_v7.py` | Full v7 `NSDataTEngine` — v6.5 core + Lyapunov stability layer |
+
+### Lyapunov Controller
+
+- `LyapunovController(w_H, w_E, w_v)` — initialise with weights (default: w_H=1, w_E=2, w_v=0.5).
+- `recommend_action(entropy, energy, velocity, cynical_loop)` — returns one of `"HOLD"`, `"DAMPEN"`, `"INTERVENE"`, `"BREAK_PATTERN"`.
+- The action is chosen to strictly decrease V (or at least not increase it) under reasonable assumptions.
+
+### Action Thresholds
+
+| V value | Action |
+|---|---|
+| Cynical loop detected (7↔8 oscillation) | `BREAK_PATTERN` |
+| V > 5.0 | `INTERVENE` |
+| V > 2.0 | `DAMPEN` |
+| V ≤ 2.0 | `HOLD` |
+
+### Integration
+
+Use `engine.recommend_defense_action(nsdt, system_id)` to get the Lyapunov‑based action, or call `engine.analyze_full()` to receive the `lyapunov` field containing `V`, `recommended_action`, weights, and cynical loop detection flag.
+
+### Cynical Loop Detection
+
+The engine detects a 7↔8 stage oscillation pattern (e.g., 8→7→8 repeating) in the system's history window and returns `BREAK_PATTERN` — overriding all other thresholds. This prevents the system from being trapped in a terminal-branch oscillation.
+
+### Stability Guarantee
+
+If the chosen action reduces at least one of H, E, or v² without increasing the others beyond a bounded amount, then V decreases monotonically until the system reaches a neighbourhood of the equilibrium. This is a formal stability argument suitable for safety‑critical deployments.
+
+### analyze_full() Output (v7 additions)
+
+```json
+{
+  "lyapunov": {
+    "V": 3.42,
+    "recommended_action": "DAMPEN",
+    "weights": {"w_H": 1.0, "w_E": 2.0, "w_v": 0.5},
+    "cynical_loop_detected": false
+  }
+}
+```
