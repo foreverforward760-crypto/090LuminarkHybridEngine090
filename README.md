@@ -203,3 +203,71 @@ If the chosen action reduces at least one of H, E, or v² without increasing the
   }
 }
 ```
+
+---
+
+## v8 – Unified Field Integration
+
+v8 closes the final architectural gap: the four subsystems that previously ran in parallel are now evaluated as a **single closed-loop field equation**.
+
+### The Unified Field Equation
+
+```
+P_modulated(s|x) ∝ P_raw(s|x) · exp(-β·E(s,x)) · exp(-γ·dV/dt)
+```
+
+Where:
+- **P_raw** — raw Bayesian posterior from centroid-distance geometry
+- **E(s, x)** — per-stage trap energy (SAPEnergy)
+- **dV/dt** — Lyapunov instability rate from trace scanner
+- **β** — energy modulation coefficient (default 0.8)
+- **γ** — stability modulation coefficient (new in v8, default 0.4)
+
+The geometry adjacency matrix acts as a **hard mask** before any soft modulation — no energy or stability penalty can override a geometric violation.
+
+### New Files
+
+| File | Purpose |
+|---|---|
+| `sap_unified_field.py` | Single field equation: geometry → probability → energy → Lyapunov in one closed loop |
+| `nsdt_engine_v8.py` | NSDataTEngine v8: `analyze_full()` uses unified field; Lyapunov instability feeds back into posterior temperature |
+| `test_harness_v8.py` | 10 deterministic fixed-seed regression tests: geometry, energy, posterior, determinism, trajectory, cynical loop, backward compat |
+
+### Subsystem Integration (v7 → v8)
+
+| Subsystem | v7 | v8 |
+|---|---|---|
+| Geometry | Hard enforcement (separate call) | Hard mask applied first in field equation |
+| Probability | Bayesian posterior (SAPConstrainedBayesian) | Distance logits + geometry mask + softmax |
+| Energy | Modulated logits (β · E) | Integrated into single logit deformation |
+| Lyapunov | Post-hoc V computation | dV/dt raises effective temperature (stability feedback loop) |
+
+### Stability Feedback Loop
+
+When the `LyapunovVulnerabilityScanner` detects rising dV/dt in the trace history, this rate is fed back into the field equation as a **temperature increase** `γ · dV/dt`. Higher temperature → higher posterior entropy → system becomes appropriately uncertain during unstable windows instead of collapsing to a false-confident stage assignment.
+
+### analyze_full() — New v8 Keys
+
+```json
+{
+  "posterior_raw":          [...],    // before energy + stability modulation
+  "stability_feedback":     0.23,     // dV/dt fed into field equation
+  "field_temperature":      0.592,    // base_temp + γ * dV/dt
+  "stability_penalty":      0.092,    // γ * dV/dt applied to logits
+  "trap_energy_per_stage":  [...],    // E(s,x) for all 10 stages
+  "unified_field":          {...}     // full UnifiedFieldResult serialised
+}
+```
+
+All v7 keys are preserved exactly. v8 output is a strict superset.
+
+### Running Tests
+
+```bash
+python3 test_harness_v8.py
+# Expected: 10/10 passed
+```
+
+### Bug Fixed in sap_geometry_engine.py
+
+`weighted_normalised_distance()` used a generator expression inside `np.sum()`. This was deprecated in NumPy and raised warnings/errors on certain versions. Fixed to use a list comprehension — semantically identical, future-safe.

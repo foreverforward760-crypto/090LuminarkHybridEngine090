@@ -101,8 +101,8 @@ class SAPGeometry:
     def weighted_normalised_distance(v1: List[float], v2: List[float],
                                       weights: List[float] = AXIS_WEIGHTS,
                                       scales: List[float] = AXIS_SCALES) -> float:
-        return np.sqrt(np.sum(w * ((a - b) / s) ** 2
-                             for w, a, b, s in zip(weights, v1, v2, scales)))
+        return np.sqrt(np.sum([w * ((a - b) / s) ** 2
+                             for w, a, b, s in zip(weights, v1, v2, scales)]))
 
     @staticmethod
     def compute_micro_position(x: List[float], stage: int,
