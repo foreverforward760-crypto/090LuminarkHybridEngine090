@@ -1,14 +1,10 @@
 __pycache__/
 *.py[cod]
-*.pyo
-*.pyd
 .env
 .venv
-venv/
-env/
+*.log
 *.egg-info/
 dist/
 build/
 .DS_Store
-*.log
-.pytest_cache/
+kairos_*.json
