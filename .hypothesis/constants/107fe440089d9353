@@ -1,0 +1,4 @@
+# file: /home/claude/luminark_rebuild/build1_overwatch_strict/sap_energy_layer.py
+# hypothesis_version: 6.151.14
+
+[0.0, 1e-05, 0.8, 1.0, 1.2, 1.5, 2.0, 4.0, 5.0, 7.0, 30.0]

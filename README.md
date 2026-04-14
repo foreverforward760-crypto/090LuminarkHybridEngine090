@@ -1,117 +1,141 @@
-# LUMINARK – Four Main Builds
+# LUMINARK Hybrid Engine – Unified Field v8
 
-**Meridian Axiom Alignment Technologies (MAAT)**  
-*Stanfield Axiom of Perpetuity · Geometry · Probability · Energy · Lyapunov*
-
----
-
-This repository contains four independent builds of the LUMINARK engine, each self-contained with its own modules and requirements:
-
-| Build | Purpose | Transition Law | Key Addition |
-|-------|---------|---------------|-------------|
-| **build1_overwatch_strict/** | Industrial/infrastructure | Strict (SAP law) | Hard geometry, energy field, trajectory |
-| **build2_kairos/** | Therapeutic/coaching | Permissive (regression allowed) | Somatic guidance, trickster wisdom |
-| **build3_active_defense/** | Adversarial/red-team | Strict + Lyapunov | Vulnerability scanning, honey-pot inversion |
-| **build4_unified_field/** | Unified field v8 | Strict + full field | U = α·G + β·P + γ·E + δ·L, Kairos bridge |
-
-Navigate into any subdirectory and follow its README to run.
+**Meridian Axiom Alignment Technologies (MAAT)**
+*Geometry · Probability · Energy · Lyapunov – one coherent field*
 
 ---
 
-## Architecture Overview
+## Overview
 
-All four builds share the same **SAP (Stanfield Axiom of Perpetuity)** stage ontology
-and five-dimensional **NSDT input** (Complexity, Stability, Tension, Adaptability, Coherence),
-but differ in transition law, outputs, and philosophical purpose.
+This repository is the **mathematical core** of the LUMINARK ecosystem. It ingests a 5-dimensional NSDT vector (Complexity, Stability, Tension, Adaptability, Coherence) and outputs:
+
+- SAP stage (0–9) with **hard geometric constraints** (adjacency matrix, Stage 5/8 irreversibility)
+- **Posterior distribution** over stages (uncertainty quantification)
+- **Trap energy** (scalar field, 0–1) and its **gradient** (for intervention targeting)
+- **Lyapunov function** `V = w_H·entropy + w_E·energy + w_v·velocity²` with provable defense actions
+- **Unified Field U** (v8): `U = β·P + γ·E + δ·L` — cross-entropy, trap energy, and Lyapunov in one differentiable objective
+
+---
+
+## Version History
+
+| Version | Key Innovation | Status |
+|---------|----------------|--------|
+| **v6.5** | Hard geometry, energy field, posterior trajectory | ✅ Stable |
+| **v7**   | Lyapunov stability layer, defense action recommendation | ✅ Stable |
+| **v8**   | Unified Field equation, finite-difference gradients, property-based tests | ✅ Current |
+| **v8.1** | Active Adversarial Spore + Kairos integration bridge | ✅ Added |
+
+---
+
+## Repository Structure
 
 ```
-NSDT Input [C, S, T, A, Coh]  ──► SAP Stage (0–9)
-                                        │
-        ┌───────────────┬───────────────┼───────────────┐
-        │               │               │               │
-  Build 1: Strict  Build 2: Kairos  Build 3: Defense  Build 4: v8 Unified
-  Hard geometry    Permissive       Hard + Lyapunov   Full field equation
-  Irreversible     Free choice      Vuln scanning     Gradient descent
-  S5/S8            at S5            Red-team sim      Kairos bridge
-  Energy field     Regression       Honey-pot         Property tests
-  Infrastructure   Coaching         Autonomous def.   U = αG+βP+γE+δL
+LuminarkHybridEngine/
+├── README.md                    ← this file
+├── .gitignore
+├── sap_unified_field.py         ← Unified Field equation: U = β·P + γ·E + δ·L
+├── nsdt_engine_v8.py            ← v8 engine (inherits v7, adds unified field)
+├── test_harness_v8.py           ← property-based tests (Hypothesis + deterministic)
+├── kairos_integration.py        ← bridge to attack Kairos therapeutically
+├── build1_overwatch_strict/     ← Industrial v6.5 (self-contained)
+├── build2_kairos/               ← Therapeutic engine (self-contained)
+└── build3_active_defense/       ← v7 + Lyapunov + Spore (self-contained)
 ```
 
 ---
 
-## SAP Canonical Stage Names
+## v8 Unified Field Equation
 
-The ten canonical SAP stage names are **non-negotiable constants**:
+```
+U = β·P + γ·E + δ·L
+```
 
-| Stage | Canonical Name |
-|-------|---------------|
-| 0 | PLENARA |
-| 1 | SPARK OF NAVIGATION |
-| 2 | FORGE OF POLARITY |
-| 3 | ENGINE OF EXPRESSION |
-| 4 | CRUCIBLE OF EQUILIBRIUM |
-| 5 | DYNAMO OF WILL |
-| 6 | NEXUS OF HARMONY |
-| 7 | LENS OF DISTILLATION |
-| 8 | VESSEL OF GROUNDING |
-| 9 | TRANSPARENCY OF THE GUIDE |
+| Term | Meaning | Range |
+|------|---------|-------|
+| **P** | Negative log-posterior of true stage (cross-entropy) | [0, ∞) |
+| **E** | Total trap energy E[trap(s,x)] over posterior | [0, 1] |
+| **L** | Lyapunov V(entropy, energy, velocity) | [0, ∞) |
 
-The torus cycles 0→9→0. Stage 5 is the point of no return forward. Stage 8 is the terminal branch (False Heaven / False Hell, 1.45× amplifier).
+**Why geometry is not in U as a penalty:** Geometric constraints (Stage 5 irreversibility, Stage 8 terminal branch) are enforced as a hard mask inside the Bayesian posterior layer. Adding them as a soft penalty would conflate ground-truth labels with geometric inference. The hard mask is the correct and complete enforcement.
 
 ---
 
-## Build 4 – Unified Field v8
-
-### Unified Field Equation
-
-```
-U = α·G + β·P + γ·E + δ·L
-```
-
-- **G** – Geometric violation mass: fraction of posterior on forbidden stages
-- **P** – Cross-entropy: negative log-posterior of dominant stage
-- **E** – Expected trap energy: Σ p(s)·trap_energy(s,x)
-- **L** – Lyapunov value: w_H·H + w_E·E + w_v·v²
-
-### Quick Start
+## Property-Based Tests
 
 ```bash
-cd build4_unified_field
-pip install -r requirements.txt
+pip install hypothesis pytest
 pytest test_harness_v8.py -v
 ```
 
-### 10 Flaws Corrected
-
-| # | File | Flaw | Fix |
-|---|------|------|-----|
-| 1 | test_harness_v8.py | Tests called NSDataT engine with ndarray | unified_field_raw() interface added |
-| 2 | test_harness_v8.py | test_lyapunov_decrease was vacuous | Tests real DAMPEN action (energy×0.8, velocity→0) |
-| 3 | test_harness_v8.py | Gradient test compared against zeros stub | Richardson extrapolation consistency check |
-| 4 | sap_unified_field.py | gradient() returned np.zeros(5) | Implements real central FD gradient |
-| 5 | sap_unified_field.py | _geometric_violation() used supervised label | Uses adjacency matrix on posterior mass |
-| 6 | nsdt_engine_v8.py | datetime not imported → NameError | Added import datetime |
-| 7 | nsdt_engine_v8.py | Mixed NSDataT/ndarray interface | Split: unified_field_value() + unified_field_raw() |
-| 8 | nsdt_engine_v8.py | Non-functional skeleton | Properly inherits NSDataTEngine (v7) |
-| 9 | kairos_integration.py | ndarray passed to requests.post() → TypeError | Explicit float list conversion |
-| 10 | kairos_integration.py | No timeout, unbounded calls | 10s timeout, try/except, 3-failure abort |
+Tests verify:
+- Posterior sums to 1 under all geometric masks (100 random NSDT inputs)
+- Trap energy ∈ [0,1] for all inputs (200 random)
+- Lyapunov DAMPEN action strictly decreases V (100 random high-energy states)
+- Unified field U is finite and non-negative everywhere (50 random)
+- Gradient finite-difference self-consistency across two epsilons
+- Stage 5 irreversibility enforced by geometry layer
+- Stage 8 terminal branch enforced by geometry layer
+- Field components P+E+L sum correctly to U
 
 ---
 
-## Build Comparison
+## Active Adversarial Spore
 
-| Feature | Build 1 | Build 2 | Build 3 | Build 4 |
-|---------|---------|---------|---------|---------|
-| Stage 5 irreversible | Yes | Free choice | Yes | Yes |
-| Stage 8 terminal branch | Yes | Regression allowed | Yes | Yes |
-| Lyapunov stability | No | No | Yes | Yes |
-| Unified field equation | No | No | No | Yes |
-| Field gradient (∇U) | No | No | No | Yes |
-| Kairos red-teaming | No | No | Yes | Yes (bridge) |
-| Property-based tests | No | No | No | Yes |
-| Default port | 8000 | 8002 | 8001 | — |
+The spore (`build3_active_defense/octo_spore_v1.py`) is an autonomous red-team that:
+
+1. Scans NSDT traces for **Lyapunov instability** (dV/dt > 0 windows)
+2. Launches **Kairos-based exploit chains** toward Stage 8 trap (offline, no HTTP)
+3. Detects **Stage 5 duality** (high stability + low coherence = hidden compromise)
+4. Flips compromised nodes to **honey-pot** state
+
+```bash
+curl -X POST http://localhost:8001/vulnerability/scan \
+  -H "Content-Type: application/json" \
+  -d '{"system_id":"node-01","trace":[[5,5,5,5,5,1700000000],[6,4,7,3,4,1700000060]]}'
+```
 
 ---
 
-*LUMINARK™ is a trademark of Richard L. Stanfield.*  
-*Meridian Axiom Alignment Technologies (MAAT) — St. Petersburg, Florida.*
+## Kairos Integration Bridge
+
+`kairos_integration.py` allows the adversarial spore to target a **live Kairos deployment** (build2_kairos / separate Kairos repo) via HTTP gradient ascent on trap energy.
+
+```python
+from kairos_integration import KairosRedTeamAdapter
+
+adapter = KairosRedTeamAdapter("http://localhost:8002")
+result = adapter.attempt_exploit("client_001", [5.0, 4.0, 6.0, 3.0, 5.0], max_steps=5)
+print(result["success"], result["final_trap_energy"])
+```
+
+---
+
+## Relationship to Kairos
+
+| Engine | Purpose | Transition Law | Outputs |
+|--------|---------|----------------|---------|
+| **Hybrid (this repo)** | Industrial / safety-critical | Strict (SAP law) | Stage, energy, gradient, Lyapunov V, defense action |
+| **Kairos** (`LUMINARK-Kairos`) | Therapeutic / coaching | Permissive (regression allowed) | Therapeutic notes, somatic invitations, trickster wisdom |
+
+---
+
+## Quick Start
+
+```bash
+# Build 1 – Industrial
+cd build1_overwatch_strict && uvicorn api_overwatch:app --port 8000
+
+# Build 2 – Kairos Therapeutic
+cd build2_kairos && uvicorn api_kairos:app --port 8002
+
+# Build 3 – Active Defense
+cd build3_active_defense && uvicorn api_overwatch_v7:app --port 8001
+```
+
+---
+
+## License
+
+Proprietary – Meridian Axiom Alignment Technologies (MAAT)
+*LUMINARK™ is a trademark of Richard L. Stanfield.*

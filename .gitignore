@@ -11,3 +11,4 @@ kairos_*.json
 .hypothesis/
 __pycache__/
 .pytest_cache/
+.hypothesis/

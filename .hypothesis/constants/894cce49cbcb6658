@@ -1,0 +1,4 @@
+# file: /home/claude/luminark_rebuild/build3_active_defense/sap_lyapunov.py
+# hypothesis_version: 6.151.14
+
+[0.0, 0.001, 0.2, 0.5, 1.0, 2.0, 5.0, 10.0, 'BREAK_PATTERN', 'DAMPEN', 'HIGH', 'HOLD', 'INTERVENE', 'MODERATE', 'V', 'dV_dt', 'error', 'index', 'instability_count', 'severity', 'state_vector', 'timestamp', 'v_series', 'vulnerabilities']
