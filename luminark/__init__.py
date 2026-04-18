@@ -5,6 +5,7 @@ from .recalibration import RecalibrationEngine
 from .dissolution import DissolutionEngine
 from .frequency_calculator import FrequencyAdapter
 from .unified_field import UnifiedField
+from .engine_factory import EngineFactory, EngineConfig
 
 __all__ = [
     'SAPStage',
@@ -16,4 +17,6 @@ __all__ = [
     'DissolutionEngine',
     'FrequencyAdapter',
     'UnifiedField',
+    'EngineFactory',
+    'EngineConfig',
 ]
