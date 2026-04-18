@@ -274,3 +274,59 @@ class SAPAnalysisResult:
             f"| Arc={self.stage_arc} | Energy={self.trap_energy:.3f} "
             f"| Risk={self.risk_level}{lyap}{uf}"
         )
+
+
+# ---------------------------------------------------------------------------
+# SAPStage  –  Legacy enum alias (used by dissolution.py, inversion_analyzer.py)
+# Maps named constants to integer SAP stage indices.
+# Constitutional stage numbers never change.
+# ---------------------------------------------------------------------------
+
+from enum import IntEnum
+
+class SAPStage(IntEnum):
+    VOID        = 0   # PLENARA
+    NAVIGATION  = 1   # SPARK OF NAVIGATION
+    POLARITY    = 2   # FORGE OF POLARITY
+    EXPRESSION  = 3   # ENGINE OF EXPRESSION
+    EQUILIBRIUM = 4   # CRUCIBLE OF EQUILIBRIUM
+    THRESHOLD   = 5   # DYNAMO OF WILL  (bifurcation / point of no return)
+    HARMONY     = 6   # NEXUS OF HARMONY
+    FOUNDATION  = 7   # LENS OF DISTILLATION
+    INTEGRATION = 8   # VESSEL OF GROUNDING
+    RELEASE     = 9   # TRANSPARENCY OF THE GUIDE
+    # Semantic aliases used in inversion_analyzer / dissolution
+    UNITY    = 6      # Nexus of Harmony → coherent synthesis
+    ANALYSIS = 3      # Engine of Expression → active discernment
+
+
+# ---------------------------------------------------------------------------
+# SystemState  –  Legacy state carrier used by dissolution.py / inversion_analyzer.py
+# Wraps a scalar SAPStage integer with context fields.
+# ---------------------------------------------------------------------------
+
+@dataclass
+class SystemState:
+    """
+    Legacy state object for InversionAnalyzer / DissolutionEngine.
+    Thin wrapper kept for backward compatibility with pre-v1.0.0 modules.
+    """
+    stage:                   SAPStage = SAPStage.VOID
+    nsdt:                    Optional[NSDTVector] = None
+    is_trap:                 bool  = False
+    trap_reason:             str   = ""
+    recommended_action:      str   = "HOLD"
+    unified_field_value:     float = 0.0
+    recalibration_recommended: bool = False
+
+    def to_dict(self) -> Dict[str, Any]:
+        return {
+            "stage":                   int(self.stage),
+            "stage_name":              SAP_STAGE_NAMES.get(int(self.stage), "UNKNOWN"),
+            "nsdt":                    self.nsdt.to_dict() if self.nsdt else None,
+            "is_trap":                 self.is_trap,
+            "trap_reason":             self.trap_reason,
+            "recommended_action":      self.recommended_action,
+            "unified_field_value":     self.unified_field_value,
+            "recalibration_recommended": self.recalibration_recommended,
+        }

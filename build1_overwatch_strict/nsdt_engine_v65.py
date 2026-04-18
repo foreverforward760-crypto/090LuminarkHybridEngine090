@@ -17,6 +17,7 @@ import numpy as np
 from sap_geometry_engine import SAPGeometry, STAGE_CENTROIDS, AXIS_WEIGHTS, AXIS_SCALES
 from sap_energy_layer import SAPEnergy
 from sap_constrained_bayesian import SAPConstrainedBayesian
+from sap_datastructures import NSDataT, TrapScoreResult, TemporalSnapshot
 
 
 class NSDataTEngine:

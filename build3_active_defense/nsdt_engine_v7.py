@@ -53,6 +53,11 @@ class NSDataT:
             "domain": self.domain,
         }
 
+    def to_vector(self) -> list:
+        """Return [C, S, T, A, Coh] as a plain Python list (used by v8 unified field)."""
+        return [self.complexity, self.stability, self.tension,
+                self.adaptability, self.coherence]
+
 @dataclass
 class TrapScoreResult:
     raw_score: float = 0.0
