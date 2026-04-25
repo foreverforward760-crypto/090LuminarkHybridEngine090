@@ -57,9 +57,11 @@ LuminarkHybridEngine/
 ├── build3_active_defense/       # High-safety/defense build
 ├── build4_unified_field/        # Full unified field build
 ├── tests/                       # Full test suite
-├── validation_suite_v8.1.py     # Synthetic validation suite
+├── validation_suite.py          # Synthetic validation suite
 ├── verify_imports.py            # Import verification script
-└── MATHEMATICAL_FOUNDATIONS_v8.1.md
+├── MATHEMATICAL_FOUNDATIONS.md  # Mathematical foundations and proofs
+├── INDUSTRIAL_CLASSIFIERS.md    # Industrial-grade Stage 6-8 classifiers
+└── TUMBLING_INVERSION_v8.2.md   # Full Tumbling Inversion Principle documentation
 ```
 
 ---
@@ -78,7 +80,10 @@ LuminarkHybridEngine/
 ## Quick Start
 
 ```python
-from luminark import EngineFactory, NSDTBuilder
+from luminark import EngineFactory, NSDTBuilder, InversionAnalyzer
+
+# Initialize the industrial/infrastructure build
+engine = EngineFactory.create('overwatch')
 
 # Build an NSDT vector from FMCSA + ELD data
 nsdt = NSDTBuilder.from_fmcsa_and_eld(
@@ -87,9 +92,8 @@ nsdt = NSDTBuilder.from_fmcsa_and_eld(
 )
 
 # Run stage analysis
-from luminark import InversionAnalyzer
 state = InversionAnalyzer.compute_stage(nsdt)
-print(state.stage, state.recommended_action)
+print(f"Stage: {state.stage}, Action: {state.recommended_action}")
 ```
 
 ```python
@@ -136,7 +140,7 @@ python verify_imports.py
 ## Version History
 
 | Version | Description |
-|---------|-------------||
+|---------|-------------|
 | v8.2.0 | Full Tumbling Inversion Principle for Stages 6-8: Conductor's Paradox, Individuation Crucible, Crystallization Paradox, Gratitude Mechanism |
 | v8.1.0 | Industrial-grade Stage 6-8 classifiers, factory layer, frequency adapter, 0-9-0 dissolution |
 | v8.0.0 | Unified field engine, four-build architecture |
