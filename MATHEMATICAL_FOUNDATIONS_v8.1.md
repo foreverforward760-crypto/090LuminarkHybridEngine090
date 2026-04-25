@@ -84,7 +84,7 @@ A **Trap State** is detected when:
 
 Interpretation: System claims stability in both domains but lacks adaptive capacity — rigid false equilibrium.
 
-**False Hell Amplifier (Stage 8):**
+**Illusion of Permanence Amplifier (Stage 8):**
 ```
 T_amplified = T × 1.45
 ```

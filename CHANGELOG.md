@@ -147,6 +147,6 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 | 8 | VESSEL OF GROUNDING |
 | 9 | TRANSPARENCY OF THE GUIDE |
 
-Torus cycles 0→9→0. Stage 5: point of no return forward. Stage 8: terminal branch (False Heaven / False Hell, 1.45× amplifier). These constants are embedded in all builds and must never be renamed, abbreviated, or altered by any AI or implementation.
+Torus cycles 0→9→0. Stage 5: point of no return forward. Stage 8: terminal branch (False Heaven / Illusion of Permanence, 1.45× amplifier). These constants are embedded in all builds and must never be renamed, abbreviated, or altered by any AI or implementation.
 
 *LUMINARK™ — Meridian Axiom Alignment Technologies (MAAT) — Richard Stanfield*

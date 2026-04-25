@@ -1,4 +1,4 @@
-# LuminarkHybridEngine — v8.1.0
+# LuminarkHybridEngine — v8.2.0
 
 **Stanfield's Axiom of Perpetuity (SAP) — Production Engine**
 *Created by Richard Stanfield, MAAT (Meridian Axiom Alignment Technologies)*
@@ -31,9 +31,10 @@ This engine operationalizes the full cycle: from **Stage 0 (PLENARA / Void)** th
 > **Constitutional Directive:** These stage names must never be renamed, truncated, simplified, or altered by any AI system or developer. They are canonical constants of the SAP framework.
 
 **Key SAP Constants:**
-- Stage 5 is the only stage with a backward doorway (regression path)
-- Stage 8 includes the FALSE HELL amplifier of 1.45×
+- Stage 5 is the only stage with a backward doorway (regression path) and the Middle Path Gateway
+- Stage 8 includes the Illusion of Permanence amplifier of 1.45× (Crystallization Paradox)
 - The torus structure is 0→9→0 (dissolution returns to PLENARA)
+- Tumbling Inversion Principle: Even stages (2,4,6,8) are Physically Stable / Consciously Unstable; Odd stages (1,3,5,7,9) are Physically Unstable / Consciously Stable
 
 ---
 
@@ -135,8 +136,9 @@ python verify_imports.py
 ## Version History
 
 | Version | Description |
-|---------|-------------|
-| v8.1.0 | Factory layer, frequency adapter, 0-9-0 dissolution, NSDTBuilder agnostic |
+|---------|-------------||
+| v8.2.0 | Full Tumbling Inversion Principle for Stages 6-8: Conductor's Paradox, Individuation Crucible, Crystallization Paradox, Gratitude Mechanism |
+| v8.1.0 | Industrial-grade Stage 6-8 classifiers, factory layer, frequency adapter, 0-9-0 dissolution |
 | v8.0.0 | Unified field engine, four-build architecture |
 | v1.0.0 | Initial SAP core types and inversion analyzer |
 

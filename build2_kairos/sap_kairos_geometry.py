@@ -25,7 +25,7 @@ STAGE_METADATA_KAIROS = {
         "trickster": "Anansi: 'Weaving the threads of healing takes time – be patient.'"},
     7: {"name": "The Lens", "human_name": "Insight & Isolation", "arc": "ascending", "polyvagal": "sympathetic",
         "trickster": "Loki: 'Isolation can become a trap – reach out.'"},
-    8: {"name": "The Vessel of Grounding", "human_name": "False Heaven / False Hell", "arc": "ascending", "polyvagal": "dorsal",
+    8: {"name": "The Vessel of Grounding", "human_name": "False Heaven / Illusion of Permanence", "arc": "ascending", "polyvagal": "dorsal",
         "trickster": "Br'er Rabbit: 'Surrender is the only escape from the trap.'"},
     9: {"name": "The Transparency", "human_name": "Dissolution & Renewal", "arc": "ascending", "polyvagal": "ventral",
         "trickster": "Eshu: 'You have become the threshold – now rest.'"},
