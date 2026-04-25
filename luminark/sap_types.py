@@ -310,6 +310,11 @@ class SystemState:
     """
     Legacy state object for InversionAnalyzer / DissolutionEngine.
     Thin wrapper kept for backward compatibility with pre-v1.0.0 modules.
+    
+    The `extra` field holds optional industrial classifier results for Stages 6-8:
+      - Stage 6: operating_margin (Safety Margin Utilization)
+      - Stage 7: failure_isolation (Failure Isolation / Component Stress-Testing)
+      - Stage 8: resource_recirculation (Resource Recirculation / Entropy Accounting)
     """
     stage:                   SAPStage = SAPStage.VOID
     nsdt:                    Optional[NSDTVector] = None
@@ -318,6 +323,7 @@ class SystemState:
     recommended_action:      str   = "HOLD"
     unified_field_value:     float = 0.0
     recalibration_recommended: bool = False
+    extra:                   Dict[str, Any] = field(default_factory=dict)
 
     def to_dict(self) -> Dict[str, Any]:
         return {
@@ -329,4 +335,5 @@ class SystemState:
             "recommended_action":      self.recommended_action,
             "unified_field_value":     self.unified_field_value,
             "recalibration_recommended": self.recalibration_recommended,
+            "extra":                   self.extra,
         }
