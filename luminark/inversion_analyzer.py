@@ -3,9 +3,14 @@ Inversion Analyzer - Core stage detection and trap identification.
 Integrates recalibration and dissolution logic.
 """
 
+from typing import List, Optional
 from .sap_types import NSDTVector, SAPStage, SystemState
 from .recalibration import RecalibrationEngine
 from .dissolution import DissolutionEngine
+from .tumbling_inversion import compute_inversion, compute_arc_direction
+from .stage_6_flow import classify_flow_quality
+from .stage_7_crucible import classify_crucible_mode
+from .stage_8_gratitude import classify_crystallization, engage_gratitude_mechanism
 
 class InversionAnalyzer:
     @staticmethod
@@ -113,7 +118,7 @@ class InversionAnalyzer:
         }
     
     @staticmethod
-    def compute_stage(nsdt: NSDTVector, allow_recalibration: bool = True) -> SystemState:
+    def compute_stage(nsdt: NSDTVector, allow_recalibration: bool = True, previous_state: Optional[SystemState] = None) -> SystemState:
         p_score = nsdt.physical_score()
         c_score = nsdt.conscious_score()
 
@@ -135,7 +140,53 @@ class InversionAnalyzer:
             is_trap = True
             trap_reason = "Denying inversion: claiming stability in both domains"
 
-        # Build extra classifiers for Stages 6-8
+        # Update history
+        nsdt_vector = [nsdt.complexity, nsdt.stability, nsdt.adaptability, nsdt.tension, nsdt.coherence]
+        history = []
+        if previous_state and previous_state.nsdt_history:
+            history = previous_state.nsdt_history[-5:]   # keep last 5
+        history.append(nsdt_vector)
+
+        # Build state object with Tumbling Inversion fields
+        state = SystemState(
+            stage=stage,
+            nsdt=nsdt,
+            nsdt_vector=nsdt_vector,
+            nsdt_history=history,
+            is_trap=is_trap,
+            trap_reason=trap_reason,
+            recommended_action=InversionAnalyzer._recommend_action(stage, is_trap, nsdt),
+            unified_field_value=InversionAnalyzer._unified_field(nsdt),
+            middle_path_accessed=previous_state.middle_path_accessed if previous_state else False,
+            witness_position_active=previous_state.witness_position_active if previous_state else False,
+            gratitude_mechanism_engaged=previous_state.gratitude_mechanism_engaged if previous_state else False,
+        )
+
+        # Stage 5 Middle Path detection
+        if stage == SAPStage.UNITY:  # Stage 5
+            # Compute witness readiness (Adaptability + Coherence > Tension + 30?)
+            witness_score = (nsdt.adaptability * 0.4) + (nsdt.coherence * 0.4) - (nsdt.tension * 0.2)
+            state.middle_path_accessed = witness_score > 50
+            state.witness_position_active = state.middle_path_accessed
+
+        # Compute inversion for this stage
+        inv = compute_inversion(nsdt_vector, int(stage))
+        state.inversion_state = inv.__dict__
+
+        # Compute arc direction using history
+        if len(history) >= 2:
+            arc, conf = compute_arc_direction(history)
+            state.arc_direction = arc
+
+        # Stage specific analysis
+        if stage == SAPStage.HARMONY:  # Stage 6
+            state.flow_analysis = classify_flow_quality(nsdt_vector, state.middle_path_accessed)
+        elif stage == SAPStage.FOUNDATION:  # Stage 7
+            state.crucible_analysis = classify_crucible_mode(nsdt_vector, state.middle_path_accessed, history)
+        elif stage == SAPStage.INTEGRATION:  # Stage 8
+            state.crystallization_analysis = classify_crystallization(nsdt_vector, state.middle_path_accessed, history)
+
+        # Build extra classifiers for backward compatibility
         extra = {}
         if stage == SAPStage.HARMONY:
             extra["operating_margin"] = InversionAnalyzer.classify_operating_margin(nsdt)
@@ -143,16 +194,7 @@ class InversionAnalyzer:
             extra["failure_isolation"] = InversionAnalyzer.classify_failure_isolation(nsdt)
         elif stage == SAPStage.INTEGRATION:
             extra["resource_recirculation"] = InversionAnalyzer.classify_resource_recirculation(nsdt)
-
-        state = SystemState(
-            stage=stage,
-            nsdt=nsdt,
-            is_trap=is_trap,
-            trap_reason=trap_reason,
-            recommended_action=InversionAnalyzer._recommend_action(stage, is_trap, nsdt),
-            unified_field_value=InversionAnalyzer._unified_field(nsdt),
-            extra=extra
-        )
+        state.extra = extra
 
         # Apply recalibration if enabled and applicable
         if allow_recalibration:
@@ -165,6 +207,23 @@ class InversionAnalyzer:
         if should_diss:
             state = DissolutionEngine.dissolve(state)
 
+        return state
+
+    @staticmethod
+    def engage_gratitude_mechanism(state: SystemState) -> SystemState:
+        """Apply the Gratitude Mechanism to reduce Revealed/Concealed divergence."""
+        if state.nsdt_vector is None:
+            return state
+        new_vector = engage_gratitude_mechanism(state.nsdt_vector)
+        state.nsdt_vector = new_vector
+        state.gratitude_mechanism_engaged = True
+        # Recompute crystallization with new vector
+        if state.stage == SAPStage.INTEGRATION:
+            state.crystallization_analysis = classify_crystallization(
+                new_vector,
+                state.middle_path_accessed,
+                state.nsdt_history
+            )
         return state
 
     @staticmethod

@@ -311,10 +311,12 @@ class SystemState:
     Legacy state object for InversionAnalyzer / DissolutionEngine.
     Thin wrapper kept for backward compatibility with pre-v1.0.0 modules.
     
-    The `extra` field holds optional industrial classifier results for Stages 6-8:
-      - Stage 6: operating_margin (Safety Margin Utilization)
-      - Stage 7: failure_isolation (Failure Isolation / Component Stress-Testing)
-      - Stage 8: resource_recirculation (Resource Recirculation / Entropy Accounting)
+    Extended fields for Stages 6-8 philosophical architecture:
+      - stage_5_gateway: Whether Stage 5 Middle Path was accessed (True) or default tumble (False)
+      - revealed_self: What the system projects externally (0-10 scale)
+      - concealed_self: What the system actually contains beneath projection (0-10 scale)
+      - consciousness_stability: Inverse of physical stability per Tumbling Inversion Principle
+      - extra: Classifier results for Stages 6-8
     """
     stage:                   SAPStage = SAPStage.VOID
     nsdt:                    Optional[NSDTVector] = None
@@ -324,16 +326,45 @@ class SystemState:
     unified_field_value:     float = 0.0
     recalibration_recommended: bool = False
     extra:                   Dict[str, Any] = field(default_factory=dict)
+    
+    # Stage 5 & 6-8 Architecture
+    stage_5_gateway:         bool  = False  # True if Middle Path accessed at Stage 5
+    middle_path_accessed:    bool  = False  # Alias for stage_5_gateway
+    witness_position_active: bool  = False  # Whether witness consciousness is maintained
+    revealed_self:           float = 5.0    # External projection (0-10)
+    concealed_self:          float = 5.0    # Internal reality (0-10)
+    consciousness_stability: float = 5.0    # Inverse of physical stability (0-10)
+    nsdt_vector:             Optional[List[float]] = None  # Raw NSDT as list
+    nsdt_history:            Optional[List[List[float]]] = None  # Last N vectors
+    inversion_state:         Optional[Dict[str, Any]] = None  # Tumbling inversion result
+    arc_direction:           str  = "indeterminate"  # ascending, descending, plateau
+    gratitude_mechanism_engaged: bool = False  # Whether gratitude mechanism is active
+    flow_analysis:           Optional[Dict[str, Any]] = None  # Stage 6 flow quality
+    crucible_analysis:       Optional[Dict[str, Any]] = None  # Stage 7 crucible mode
+    crystallization_analysis: Optional[Dict[str, Any]] = None  # Stage 8 crystallization
 
     def to_dict(self) -> Dict[str, Any]:
         return {
             "stage":                   int(self.stage),
             "stage_name":              SAP_STAGE_NAMES.get(int(self.stage), "UNKNOWN"),
             "nsdt":                    self.nsdt.to_dict() if self.nsdt else None,
+            "nsdt_vector":             self.nsdt_vector,
             "is_trap":                 self.is_trap,
             "trap_reason":             self.trap_reason,
             "recommended_action":      self.recommended_action,
             "unified_field_value":     self.unified_field_value,
             "recalibration_recommended": self.recalibration_recommended,
             "extra":                   self.extra,
+            "stage_5_gateway":         self.stage_5_gateway,
+            "middle_path_accessed":    self.middle_path_accessed,
+            "witness_position_active": self.witness_position_active,
+            "revealed_self":           self.revealed_self,
+            "concealed_self":          self.concealed_self,
+            "consciousness_stability": self.consciousness_stability,
+            "inversion_state":         self.inversion_state,
+            "arc_direction":           self.arc_direction,
+            "gratitude_mechanism_engaged": self.gratitude_mechanism_engaged,
+            "flow_analysis":           self.flow_analysis,
+            "crucible_analysis":       self.crucible_analysis,
+            "crystallization_analysis": self.crystallization_analysis,
         }
