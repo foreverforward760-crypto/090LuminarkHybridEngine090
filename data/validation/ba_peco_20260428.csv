@@ -1,0 +1,25 @@
+timestamp,complexity,stability,adaptability,tension,coherence,event_min_stage,lead_time_hours,ba_code,ba_name,region,volatility,event_type
+2026-04-28 00:00,33.82,69.91,58.81,36.39,75.69,1,9,PECO,PECO Energy,eastern,low_volatility,cascade
+2026-04-28 01:00,39.98,70.81,64.32,26.29,68.81,1,9,PECO,PECO Energy,eastern,low_volatility,cascade
+2026-04-28 02:00,53.37,77.01,54.92,28.60,67.35,1,9,PECO,PECO Energy,eastern,low_volatility,cascade
+2026-04-28 03:00,38.87,63.43,55.79,23.35,74.12,1,9,PECO,PECO Energy,eastern,low_volatility,cascade
+2026-04-28 04:00,38.31,68.54,69.09,37.04,73.41,1,9,PECO,PECO Energy,eastern,low_volatility,cascade
+2026-04-28 05:00,33.60,61.42,60.38,29.08,76.18,1,9,PECO,PECO Energy,eastern,low_volatility,cascade
+2026-04-28 06:00,37.03,71.44,53.87,25.95,67.61,1,9,PECO,PECO Energy,eastern,low_volatility,cascade
+2026-04-28 07:00,29.05,63.45,66.93,34.38,74.48,1,9,PECO,PECO Energy,eastern,low_volatility,cascade
+2026-04-28 08:00,51.19,74.39,53.26,39.65,64.33,1,9,PECO,PECO Energy,eastern,low_volatility,cascade
+2026-04-28 09:00,47.51,63.94,54.00,32.26,65.93,1,9,PECO,PECO Energy,eastern,low_volatility,cascade
+2026-04-28 10:00,40.92,62.55,60.83,26.14,68.35,1,9,PECO,PECO Energy,eastern,low_volatility,cascade
+2026-04-28 11:00,44.22,74.82,64.91,29.23,77.40,1,9,PECO,PECO Energy,eastern,low_volatility,cascade
+2026-04-28 12:00,38.53,68.77,51.05,26.58,77.77,1,9,PECO,PECO Energy,eastern,low_volatility,cascade
+2026-04-28 13:00,38.52,71.95,60.45,38.62,73.95,1,9,PECO,PECO Energy,eastern,low_volatility,cascade
+2026-04-28 14:00,41.82,63.68,59.83,19.60,63.25,1,9,PECO,PECO Energy,eastern,low_volatility,cascade
+2026-04-28 15:00,38.95,75.93,57.46,39.88,83.15,1,9,PECO,PECO Energy,eastern,low_volatility,cascade
+2026-04-28 16:00,46.88,71.08,49.21,29.86,69.58,1,9,PECO,PECO Energy,eastern,low_volatility,cascade
+2026-04-28 17:00,41.67,65.10,64.43,38.90,66.03,1,9,PECO,PECO Energy,eastern,low_volatility,cascade
+2026-04-28 18:00,37.74,65.72,58.32,22.94,65.33,1,9,PECO,PECO Energy,eastern,low_volatility,cascade
+2026-04-28 19:00,41.78,66.00,56.01,28.86,66.78,1,9,PECO,PECO Energy,eastern,low_volatility,cascade
+2026-04-28 20:00,32.62,60.17,56.98,36.86,66.04,1,9,PECO,PECO Energy,eastern,low_volatility,cascade
+2026-04-28 21:00,37.08,63.92,57.01,21.59,76.94,1,9,PECO,PECO Energy,eastern,low_volatility,cascade
+2026-04-28 22:00,28.62,80.87,68.02,29.40,67.60,1,9,PECO,PECO Energy,eastern,low_volatility,cascade
+2026-04-28 23:00,41.00,72.24,66.82,28.15,71.96,1,9,PECO,PECO Energy,eastern,low_volatility,cascade

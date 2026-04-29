@@ -1,0 +1,25 @@
+timestamp,complexity,stability,adaptability,tension,coherence,event_min_stage,lead_time_hours,ba_code,ba_name,region,volatility,event_type
+2026-04-28 00:00,47.82,85.03,39.12,52.21,71.99,0,12,ERCOT,Electric Reliability Council of Texas,texas,high_volatility,oscillation
+2026-04-28 01:00,75.31,66.83,57.98,85.01,57.05,0,12,ERCOT,Electric Reliability Council of Texas,texas,high_volatility,oscillation
+2026-04-28 02:00,72.66,34.69,66.26,86.22,38.50,0,12,ERCOT,Electric Reliability Council of Texas,texas,high_volatility,oscillation
+2026-04-28 03:00,48.04,17.22,35.62,46.13,28.41,0,12,ERCOT,Electric Reliability Council of Texas,texas,high_volatility,oscillation
+2026-04-28 04:00,25.38,39.04,19.17,17.55,42.65,0,12,ERCOT,Electric Reliability Council of Texas,texas,high_volatility,oscillation
+2026-04-28 05:00,22.68,63.43,22.34,17.88,64.91,0,12,ERCOT,Electric Reliability Council of Texas,texas,high_volatility,oscillation
+2026-04-28 06:00,52.76,76.67,35.94,53.94,70.42,0,12,ERCOT,Electric Reliability Council of Texas,texas,high_volatility,oscillation
+2026-04-28 07:00,75.34,74.71,52.50,86.97,63.36,0,12,ERCOT,Electric Reliability Council of Texas,texas,high_volatility,oscillation
+2026-04-28 08:00,71.85,33.67,60.13,87.22,38.59,0,12,ERCOT,Electric Reliability Council of Texas,texas,high_volatility,oscillation
+2026-04-28 09:00,53.86,20.42,39.99,49.36,27.17,0,12,ERCOT,Electric Reliability Council of Texas,texas,high_volatility,oscillation
+2026-04-28 10:00,26.63,34.24,20.44,14.94,43.32,0,12,ERCOT,Electric Reliability Council of Texas,texas,high_volatility,oscillation
+2026-04-28 11:00,27.07,69.52,23.70,11.06,58.99,0,12,ERCOT,Electric Reliability Council of Texas,texas,high_volatility,oscillation
+2026-04-28 12:00,51.57,78.13,40.45,55.54,77.69,0,12,ERCOT,Electric Reliability Council of Texas,texas,high_volatility,oscillation
+2026-04-28 13:00,78.26,58.50,57.65,85.64,58.35,0,12,ERCOT,Electric Reliability Council of Texas,texas,high_volatility,oscillation
+2026-04-28 14:00,74.48,33.76,62.47,84.65,44.44,0,12,ERCOT,Electric Reliability Council of Texas,texas,high_volatility,oscillation
+2026-04-28 15:00,51.69,20.67,37.91,49.59,28.85,0,12,ERCOT,Electric Reliability Council of Texas,texas,high_volatility,oscillation
+2026-04-28 16:00,21.72,32.92,24.62,14.90,33.66,0,12,ERCOT,Electric Reliability Council of Texas,texas,high_volatility,oscillation
+2026-04-28 17:00,24.04,63.05,25.96,12.69,56.35,0,12,ERCOT,Electric Reliability Council of Texas,texas,high_volatility,oscillation
+2026-04-28 18:00,48.25,75.80,39.78,48.60,72.51,0,12,ERCOT,Electric Reliability Council of Texas,texas,high_volatility,oscillation
+2026-04-28 19:00,81.37,64.66,58.98,81.64,63.14,0,12,ERCOT,Electric Reliability Council of Texas,texas,high_volatility,oscillation
+2026-04-28 20:00,73.50,32.06,63.57,85.23,42.67,0,12,ERCOT,Electric Reliability Council of Texas,texas,high_volatility,oscillation
+2026-04-28 21:00,50.29,25.17,39.62,52.55,26.68,0,12,ERCOT,Electric Reliability Council of Texas,texas,high_volatility,oscillation
+2026-04-28 22:00,23.77,33.82,24.88,16.64,41.99,0,12,ERCOT,Electric Reliability Council of Texas,texas,high_volatility,oscillation
+2026-04-28 23:00,24.29,65.12,18.03,17.19,58.06,0,12,ERCOT,Electric Reliability Council of Texas,texas,high_volatility,oscillation

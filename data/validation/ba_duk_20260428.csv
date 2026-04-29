@@ -1,0 +1,25 @@
+timestamp,complexity,stability,adaptability,tension,coherence,event_min_stage,lead_time_hours,ba_code,ba_name,region,volatility,event_type
+2026-04-28 00:00,38.47,70.60,62.14,30.68,66.27,1,21,DUK,Duke Energy,eastern,low_volatility,brittleness
+2026-04-28 01:00,48.37,71.43,67.43,27.66,64.53,1,21,DUK,Duke Energy,eastern,low_volatility,brittleness
+2026-04-28 02:00,47.79,78.11,58.03,19.05,68.69,1,21,DUK,Duke Energy,eastern,low_volatility,brittleness
+2026-04-28 03:00,42.56,65.95,65.83,38.79,73.21,1,21,DUK,Duke Energy,eastern,low_volatility,brittleness
+2026-04-28 04:00,42.38,71.93,61.24,17.66,72.56,1,21,DUK,Duke Energy,eastern,low_volatility,brittleness
+2026-04-28 05:00,36.96,77.51,56.67,26.59,71.08,1,21,DUK,Duke Energy,eastern,low_volatility,brittleness
+2026-04-28 06:00,34.58,72.10,53.23,33.19,67.87,1,21,DUK,Duke Energy,eastern,low_volatility,brittleness
+2026-04-28 07:00,36.78,72.37,54.08,25.59,68.55,1,21,DUK,Duke Energy,eastern,low_volatility,brittleness
+2026-04-28 08:00,44.05,77.02,56.04,24.02,62.80,1,21,DUK,Duke Energy,eastern,low_volatility,brittleness
+2026-04-28 09:00,36.63,66.91,71.66,40.44,65.67,1,21,DUK,Duke Energy,eastern,low_volatility,brittleness
+2026-04-28 10:00,40.08,70.84,61.87,32.03,68.62,1,21,DUK,Duke Energy,eastern,low_volatility,brittleness
+2026-04-28 11:00,43.34,66.73,61.77,25.53,70.48,1,21,DUK,Duke Energy,eastern,low_volatility,brittleness
+2026-04-28 12:00,41.39,65.23,61.66,22.90,63.62,1,21,DUK,Duke Energy,eastern,low_volatility,brittleness
+2026-04-28 13:00,42.80,69.91,68.79,34.04,75.74,1,21,DUK,Duke Energy,eastern,low_volatility,brittleness
+2026-04-28 14:00,37.48,64.63,64.62,31.93,68.25,1,21,DUK,Duke Energy,eastern,low_volatility,brittleness
+2026-04-28 15:00,41.82,63.90,56.63,29.73,76.88,1,21,DUK,Duke Energy,eastern,low_volatility,brittleness
+2026-04-28 16:00,37.27,76.72,51.98,33.56,76.61,1,21,DUK,Duke Energy,eastern,low_volatility,brittleness
+2026-04-28 17:00,51.67,64.68,64.90,32.84,71.09,1,21,DUK,Duke Energy,eastern,low_volatility,brittleness
+2026-04-28 18:00,38.01,76.47,56.78,34.19,72.49,1,21,DUK,Duke Energy,eastern,low_volatility,brittleness
+2026-04-28 19:00,37.92,71.26,61.35,36.13,71.29,1,21,DUK,Duke Energy,eastern,low_volatility,brittleness
+2026-04-28 20:00,36.65,70.10,55.85,26.30,72.53,1,21,DUK,Duke Energy,eastern,low_volatility,brittleness
+2026-04-28 21:00,40.00,69.38,68.48,28.27,76.79,1,21,DUK,Duke Energy,eastern,low_volatility,brittleness
+2026-04-28 22:00,35.79,69.20,62.03,28.33,71.31,1,21,DUK,Duke Energy,eastern,low_volatility,brittleness
+2026-04-28 23:00,49.98,69.97,65.66,34.24,76.59,1,21,DUK,Duke Energy,eastern,low_volatility,brittleness

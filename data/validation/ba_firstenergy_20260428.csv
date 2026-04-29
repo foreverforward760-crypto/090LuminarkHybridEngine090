@@ -1,0 +1,25 @@
+timestamp,complexity,stability,adaptability,tension,coherence,event_min_stage,lead_time_hours,ba_code,ba_name,region,volatility,event_type
+2026-04-28 00:00,39.59,75.56,64.54,37.23,73.95,1,14,FirstEnergy,FirstEnergy Corp,eastern,medium_volatility,brittleness
+2026-04-28 01:00,45.86,64.05,71.50,29.94,68.03,1,14,FirstEnergy,FirstEnergy Corp,eastern,medium_volatility,brittleness
+2026-04-28 02:00,35.12,68.18,57.63,31.07,65.62,1,14,FirstEnergy,FirstEnergy Corp,eastern,medium_volatility,brittleness
+2026-04-28 03:00,40.11,67.55,58.15,27.70,65.70,1,14,FirstEnergy,FirstEnergy Corp,eastern,medium_volatility,brittleness
+2026-04-28 04:00,44.30,69.44,57.94,33.62,74.45,1,14,FirstEnergy,FirstEnergy Corp,eastern,medium_volatility,brittleness
+2026-04-28 05:00,35.40,66.49,55.00,27.08,71.23,1,14,FirstEnergy,FirstEnergy Corp,eastern,medium_volatility,brittleness
+2026-04-28 06:00,39.34,71.65,53.25,24.70,68.89,1,14,FirstEnergy,FirstEnergy Corp,eastern,medium_volatility,brittleness
+2026-04-28 07:00,47.35,61.29,54.78,38.60,62.36,1,14,FirstEnergy,FirstEnergy Corp,eastern,medium_volatility,brittleness
+2026-04-28 08:00,44.96,77.94,65.45,43.89,75.94,1,14,FirstEnergy,FirstEnergy Corp,eastern,medium_volatility,brittleness
+2026-04-28 09:00,36.47,77.12,55.97,21.02,66.72,1,14,FirstEnergy,FirstEnergy Corp,eastern,medium_volatility,brittleness
+2026-04-28 10:00,38.69,75.51,51.22,26.67,67.83,1,14,FirstEnergy,FirstEnergy Corp,eastern,medium_volatility,brittleness
+2026-04-28 11:00,37.41,60.32,63.80,24.62,73.11,1,14,FirstEnergy,FirstEnergy Corp,eastern,medium_volatility,brittleness
+2026-04-28 12:00,37.57,72.82,65.02,26.53,73.06,1,14,FirstEnergy,FirstEnergy Corp,eastern,medium_volatility,brittleness
+2026-04-28 13:00,42.89,68.88,56.84,29.52,72.67,1,14,FirstEnergy,FirstEnergy Corp,eastern,medium_volatility,brittleness
+2026-04-28 14:00,40.75,65.17,57.43,22.80,62.46,1,14,FirstEnergy,FirstEnergy Corp,eastern,medium_volatility,brittleness
+2026-04-28 15:00,36.33,83.43,53.01,24.11,77.31,1,14,FirstEnergy,FirstEnergy Corp,eastern,medium_volatility,brittleness
+2026-04-28 16:00,35.09,70.17,65.49,31.91,74.33,1,14,FirstEnergy,FirstEnergy Corp,eastern,medium_volatility,brittleness
+2026-04-28 17:00,34.56,75.59,65.21,32.68,67.91,1,14,FirstEnergy,FirstEnergy Corp,eastern,medium_volatility,brittleness
+2026-04-28 18:00,29.74,69.98,60.11,36.22,75.16,1,14,FirstEnergy,FirstEnergy Corp,eastern,medium_volatility,brittleness
+2026-04-28 19:00,40.41,76.31,65.71,35.02,69.27,1,14,FirstEnergy,FirstEnergy Corp,eastern,medium_volatility,brittleness
+2026-04-28 20:00,34.50,76.56,67.29,33.21,79.14,1,14,FirstEnergy,FirstEnergy Corp,eastern,medium_volatility,brittleness
+2026-04-28 21:00,36.70,74.20,61.73,37.38,65.08,1,14,FirstEnergy,FirstEnergy Corp,eastern,medium_volatility,brittleness
+2026-04-28 22:00,40.64,71.62,55.05,23.79,77.00,1,14,FirstEnergy,FirstEnergy Corp,eastern,medium_volatility,brittleness
+2026-04-28 23:00,37.66,62.60,59.24,33.75,68.44,1,14,FirstEnergy,FirstEnergy Corp,eastern,medium_volatility,brittleness
