@@ -1,0 +1,25 @@
+{
+  "timestamp": "2026-04-28T22:41:48.541552",
+  "total_files_processed": 1,
+  "files": [
+    {
+      "filename": "sample_texas_2021.csv",
+      "total_rows": 24,
+      "stage_distribution": {
+        "1": 1,
+        "2": 3,
+        "3": 3,
+        "4": 5,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 8,
+        "9": 1
+      },
+      "pressure_mean": 44.45416666666667,
+      "critical_events": 10,
+      "critical_percentage": 41.66666666666667,
+      "output_path": "results/sample_texas_2021_classified.csv"
+    }
+  ]
+}
