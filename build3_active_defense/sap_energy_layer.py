@@ -11,7 +11,7 @@ class SAPEnergy:
     def trap_energy(stage: int, x: List[float]) -> float:
         """Geometry‑derived energy potential for a given stage (0‑1 range)."""
         c, s, t, a, coh = x
-        if stage == 8:  # False heaven / false hell
+        if stage == 8:  # Illusion of Permanence (Crystallization Paradox)
             return max(0.0, min(1.0, (2.0 * coh - 1.5 * a + 1.2 * s) / 5.0))
         if stage == 7:  # Permanent isolation
             return max(0.0, min(1.0, (1.5 * t - 1.0 * a) / 5.0))

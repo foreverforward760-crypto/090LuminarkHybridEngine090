@@ -81,7 +81,7 @@ Confirm the following canonical constants are intact in `sap_types.py`:
 | Stage 8 | VESSEL OF GROUNDING | ☐ |
 | Stage 9 | TRANSPARENCY OF THE GUIDE | ☐ |
 | Stage 5 backward doorway | Present | ☐ |
-| Stage 8 FALSE HELL amplifier | 1.45× | ☐ |
+| Stage 8 Illusion of Permanence Amplifier | 1.45× | ☐ |
 | Dissolution threshold | C≥95, D≥80, T≤20 | ☐ |
 
 ---

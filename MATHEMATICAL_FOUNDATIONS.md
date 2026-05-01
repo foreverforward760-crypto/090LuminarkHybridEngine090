@@ -16,7 +16,7 @@ The SAP framework models system evolution as a continuous torus cycle:
 
 - **Stage 0 (PLENARA):** Void / primordial potential. All NSDT values reset.
 - **Stage 5 (DYNAMO OF WILL):** The only stage with a backward doorway (regression path to Stage 4).
-- **Stage 8 (VESSEL OF GROUNDING):** Contains the FALSE HELL amplifier (×1.45).
+- **Stage 8 (VESSEL OF GROUNDING):** Contains the Illusion of Permanence Amplifier (×1.45).
 - **Stage 9 (TRANSPARENCY OF THE GUIDE):** Dissolution trigger when thresholds are met.
 
 ---

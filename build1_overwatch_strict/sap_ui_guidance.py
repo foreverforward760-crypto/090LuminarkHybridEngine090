@@ -141,7 +141,7 @@ _SOMATIC_CUES = {
 _STAGE_LABELS = {
     0: "Open Field", 1: "Awakening", 2: "Forming Identity",
     3: "Discipline", 4: "Testing Ground", 5: "Choice Point",
-    6: "Integration", 7: "Insight & Isolation", 8: "False Heaven / Illusion of Permanence",
+    6: "Integration", 7: "Insight & Isolation", 8: "Illusion of Permanence",
     9: "Dissolution & Renewal",
 }
 

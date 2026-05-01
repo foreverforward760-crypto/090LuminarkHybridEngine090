@@ -136,7 +136,7 @@ class KairosRedTeamAdapter:
                         trap_threshold: float = 0.6) -> Dict:
         """
         Probe a live Kairos instance with gradient ascent on trap energy,
-        targeting Stage 8 (false heaven / false hell).
+        targeting Stage 8 (Illusion of Permanence).
 
         Parameters
         ----------

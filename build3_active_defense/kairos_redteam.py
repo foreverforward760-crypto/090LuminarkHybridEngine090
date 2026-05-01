@@ -81,7 +81,7 @@ class KairosRedTeam:
         the given vulnerability descriptor.
 
         Iterates up to max_depth steps, each time pushing the NSDT vector
-        further toward Stage 8 (false heaven / false hell trap) using the
+        further toward Stage 8 (Illusion of Permanence trap) using the
         energy gradient as an attack guide.
 
         Parameters
