@@ -63,7 +63,7 @@ CANONICAL_VECTORS = [
     # Stage 8 – Vessel of Grounding (trap territory)
     ("stage8_typical",    [7.5, 7.0, 8.0, 2.0, 2.0]),
     ("stage8_high_coh",   [8.0, 8.0, 8.5, 1.5, 3.0]),
-    ("stage8_false_hell", [8.0, 7.5, 9.0, 1.0, 0.5]),
+    ("stage8_vessel_of_grounding", [8.0, 7.5, 9.0, 1.0, 0.5]),
 
     # Stage 9 – Transparency of the Guide
     ("stage9_typical",    [8.0, 2.0, 8.5, 1.5, 1.5]),
