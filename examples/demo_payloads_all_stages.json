@@ -1,0 +1,516 @@
+{
+  "version": "1.1.0",
+  "generated": "2026-05-07",
+  "classifier_config": {
+    "build": "overwatch",
+    "temperature": 0.4,
+    "beta": 0.8
+  },
+  "axis_scale": "[0.0, 10.0]",
+  "axis_order": [
+    "complexity",
+    "stability",
+    "tension",
+    "adaptability",
+    "coherence"
+  ],
+  "description": "Two-tier demo payload set for the LUMINARK SAP classifier. Standard payloads: one per stage (0-9), each MAP-verified to classify correctly. Trap payloads: stages 5, 7, 8 at pathological extremes \u2014 these activate the energy layer trap formulas (trap_energy > 0). Note: the energy layer intentionally DEFORMS the posterior AWAY from trap stages, so trap payloads may not MAP-classify to the named stage \u2014 this is correct behavior. The trap_energy value is what matters for intervention decisions.",
+  "standard_payloads": [
+    {
+      "stage_index": 0,
+      "stage_name": "PLENARA",
+      "stage_arc": "neutral",
+      "variant": "standard",
+      "nsdt": {
+        "complexity": 0.1,
+        "stability": 0.2,
+        "tension": 0.1,
+        "adaptability": 0.1,
+        "coherence": 0.1
+      },
+      "http_request": {
+        "POST": "/v1/classify",
+        "body": {
+          "complexity": 0.1,
+          "stability": 0.2,
+          "tension": 0.1,
+          "adaptability": 0.1,
+          "coherence": 0.1,
+          "domain": "general",
+          "system_id": "demo_s0_std"
+        }
+      },
+      "classifier_output": {
+        "map_stage": 0,
+        "map_stage_name": "PLENARA",
+        "p_target_stage": 0.6637,
+        "p_map_stage": 0.6637,
+        "expected_stage": 1.2902,
+        "entropy": 1.3224,
+        "trap_energy": 0.0,
+        "risk_level": "LOW",
+        "alert_color": "GREEN"
+      },
+      "inversion_type": "special",
+      "note": "Post-dissolution void. All axes near zero. Complete reset state."
+    },
+    {
+      "stage_index": 1,
+      "stage_name": "SPARK OF NAVIGATION",
+      "stage_arc": "descending",
+      "variant": "standard",
+      "nsdt": {
+        "complexity": 1.0,
+        "stability": 8.0,
+        "tension": 1.0,
+        "adaptability": 1.0,
+        "coherence": 1.0
+      },
+      "http_request": {
+        "POST": "/v1/classify",
+        "body": {
+          "complexity": 1.0,
+          "stability": 8.0,
+          "tension": 1.0,
+          "adaptability": 1.0,
+          "coherence": 1.0,
+          "domain": "general",
+          "system_id": "demo_s1_std"
+        }
+      },
+      "classifier_output": {
+        "map_stage": 1,
+        "map_stage_name": "SPARK OF NAVIGATION",
+        "p_target_stage": 0.4169,
+        "p_map_stage": 0.4169,
+        "expected_stage": 2.2718,
+        "entropy": 1.6792,
+        "trap_energy": 0.0,
+        "risk_level": "LOW",
+        "alert_color": "GREEN"
+      },
+      "inversion_type": "odd",
+      "note": "High physical stability, all other axes minimal. First directional ignition."
+    },
+    {
+      "stage_index": 2,
+      "stage_name": "FORGE OF POLARITY",
+      "stage_arc": "descending",
+      "variant": "standard",
+      "nsdt": {
+        "complexity": 2.0,
+        "stability": 7.0,
+        "tension": 2.0,
+        "adaptability": 2.0,
+        "coherence": 2.0
+      },
+      "http_request": {
+        "POST": "/v1/classify",
+        "body": {
+          "complexity": 2.0,
+          "stability": 7.0,
+          "tension": 2.0,
+          "adaptability": 2.0,
+          "coherence": 2.0,
+          "domain": "general",
+          "system_id": "demo_s2_std"
+        }
+      },
+      "classifier_output": {
+        "map_stage": 2,
+        "map_stage_name": "FORGE OF POLARITY",
+        "p_target_stage": 0.3382,
+        "p_map_stage": 0.3382,
+        "expected_stage": 2.7983,
+        "entropy": 1.8345,
+        "trap_energy": 0.0,
+        "risk_level": "LOW",
+        "alert_color": "GREEN"
+      },
+      "inversion_type": "even",
+      "note": "Early consolidation. Conflicting signals forming. Polarization onset."
+    },
+    {
+      "stage_index": 3,
+      "stage_name": "ENGINE OF EXPRESSION",
+      "stage_arc": "descending",
+      "variant": "standard",
+      "nsdt": {
+        "complexity": 4.0,
+        "stability": 7.0,
+        "tension": 2.5,
+        "adaptability": 3.0,
+        "coherence": 4.0
+      },
+      "http_request": {
+        "POST": "/v1/classify",
+        "body": {
+          "complexity": 4.0,
+          "stability": 7.0,
+          "tension": 2.5,
+          "adaptability": 3.0,
+          "coherence": 4.0,
+          "domain": "general",
+          "system_id": "demo_s3_std"
+        }
+      },
+      "classifier_output": {
+        "map_stage": 3,
+        "map_stage_name": "ENGINE OF EXPRESSION",
+        "p_target_stage": 0.3072,
+        "p_map_stage": 0.3072,
+        "expected_stage": 3.5188,
+        "entropy": 1.8907,
+        "trap_energy": 0.0,
+        "risk_level": "LOW",
+        "alert_color": "GREEN"
+      },
+      "inversion_type": "odd",
+      "note": "Breakout move. Rising complexity and coherence with maintained stability."
+    },
+    {
+      "stage_index": 4,
+      "stage_name": "CRUCIBLE OF EQUILIBRIUM",
+      "stage_arc": "descending",
+      "variant": "standard",
+      "nsdt": {
+        "complexity": 3.5,
+        "stability": 6.5,
+        "tension": 3.0,
+        "adaptability": 3.5,
+        "coherence": 5.0
+      },
+      "http_request": {
+        "POST": "/v1/classify",
+        "body": {
+          "complexity": 3.5,
+          "stability": 6.5,
+          "tension": 3.0,
+          "adaptability": 3.5,
+          "coherence": 5.0,
+          "domain": "general",
+          "system_id": "demo_s4_std"
+        }
+      },
+      "classifier_output": {
+        "map_stage": 4,
+        "map_stage_name": "CRUCIBLE OF EQUILIBRIUM",
+        "p_target_stage": 0.3221,
+        "p_map_stage": 0.3221,
+        "expected_stage": 3.8212,
+        "entropy": 1.9123,
+        "trap_energy": 0.0,
+        "risk_level": "LOW",
+        "alert_color": "GREEN"
+      },
+      "inversion_type": "even",
+      "note": "Sustainable performance. All five axes in healthy balance."
+    },
+    {
+      "stage_index": 5,
+      "stage_name": "DYNAMO OF WILL",
+      "stage_arc": "bifurcation",
+      "variant": "standard",
+      "nsdt": {
+        "complexity": 5.1,
+        "stability": 3.5,
+        "tension": 5.5,
+        "adaptability": 4.0,
+        "coherence": 4.9
+      },
+      "http_request": {
+        "POST": "/v1/classify",
+        "body": {
+          "complexity": 5.1,
+          "stability": 3.5,
+          "tension": 5.5,
+          "adaptability": 4.0,
+          "coherence": 4.9,
+          "domain": "general",
+          "system_id": "demo_s5_std"
+        }
+      },
+      "classifier_output": {
+        "map_stage": 5,
+        "map_stage_name": "DYNAMO OF WILL",
+        "p_target_stage": 0.3317,
+        "p_map_stage": 0.3317,
+        "expected_stage": 4.8262,
+        "entropy": 1.9509,
+        "trap_energy": 0.0,
+        "risk_level": "LOW",
+        "alert_color": "GREEN"
+      },
+      "inversion_type": "odd",
+      "note": "Bifurcation point. Rising tension, reduced stability. Three-way fork imminent."
+    },
+    {
+      "stage_index": 6,
+      "stage_name": "NEXUS OF HARMONY",
+      "stage_arc": "ascending",
+      "variant": "standard",
+      "nsdt": {
+        "complexity": 6.0,
+        "stability": 5.5,
+        "tension": 4.0,
+        "adaptability": 6.0,
+        "coherence": 6.5
+      },
+      "http_request": {
+        "POST": "/v1/classify",
+        "body": {
+          "complexity": 6.0,
+          "stability": 5.5,
+          "tension": 4.0,
+          "adaptability": 6.0,
+          "coherence": 6.5,
+          "domain": "general",
+          "system_id": "demo_s6_std"
+        }
+      },
+      "classifier_output": {
+        "map_stage": 6,
+        "map_stage_name": "NEXUS OF HARMONY",
+        "p_target_stage": 0.4374,
+        "p_map_stage": 0.4374,
+        "expected_stage": 5.0412,
+        "entropy": 1.7607,
+        "trap_energy": 0.0,
+        "risk_level": "LOW",
+        "alert_color": "GREEN"
+      },
+      "inversion_type": "even",
+      "note": "Peak integration. High adaptability and coherence. All systems synchronized."
+    },
+    {
+      "stage_index": 7,
+      "stage_name": "LENS OF DISTILLATION",
+      "stage_arc": "ascending",
+      "variant": "standard",
+      "nsdt": {
+        "complexity": 7.0,
+        "stability": 2.0,
+        "tension": 6.3,
+        "adaptability": 9.5,
+        "coherence": 2.4
+      },
+      "http_request": {
+        "POST": "/v1/classify",
+        "body": {
+          "complexity": 7.0,
+          "stability": 2.0,
+          "tension": 6.3,
+          "adaptability": 9.5,
+          "coherence": 2.4,
+          "domain": "general",
+          "system_id": "demo_s7_std"
+        }
+      },
+      "classifier_output": {
+        "map_stage": 7,
+        "map_stage_name": "LENS OF DISTILLATION",
+        "p_target_stage": 0.4204,
+        "p_map_stage": 0.4204,
+        "expected_stage": 6.1213,
+        "entropy": 1.8492,
+        "trap_energy": 0.0,
+        "risk_level": "LOW",
+        "alert_color": "GREEN"
+      },
+      "inversion_type": "odd",
+      "note": "Divergences emerging. Very high adaptability, low stability and coherence."
+    },
+    {
+      "stage_index": 8,
+      "stage_name": "VESSEL OF GROUNDING",
+      "stage_arc": "ascending",
+      "variant": "standard",
+      "nsdt": {
+        "complexity": 10.0,
+        "stability": 7.1,
+        "tension": 10.0,
+        "adaptability": 5.7,
+        "coherence": 0.0
+      },
+      "http_request": {
+        "POST": "/v1/classify",
+        "body": {
+          "complexity": 10.0,
+          "stability": 7.1,
+          "tension": 10.0,
+          "adaptability": 5.7,
+          "coherence": 0.0,
+          "domain": "general",
+          "system_id": "demo_s8_std"
+        }
+      },
+      "classifier_output": {
+        "map_stage": 8,
+        "map_stage_name": "VESSEL OF GROUNDING",
+        "p_target_stage": 0.3886,
+        "p_map_stage": 0.3886,
+        "expected_stage": 6.5238,
+        "entropy": 1.8322,
+        "trap_energy": 0.0,
+        "risk_level": "LOW",
+        "alert_color": "GREEN"
+      },
+      "inversion_type": "even",
+      "note": "Vessel of Grounding (healthy entry). Maximum complexity+tension, coherence collapsing."
+    },
+    {
+      "stage_index": 9,
+      "stage_name": "TRANSPARENCY OF THE GUIDE",
+      "stage_arc": "ascending",
+      "variant": "standard",
+      "nsdt": {
+        "complexity": 8.0,
+        "stability": 2.0,
+        "tension": 8.5,
+        "adaptability": 1.5,
+        "coherence": 1.5
+      },
+      "http_request": {
+        "POST": "/v1/classify",
+        "body": {
+          "complexity": 8.0,
+          "stability": 2.0,
+          "tension": 8.5,
+          "adaptability": 1.5,
+          "coherence": 1.5,
+          "domain": "general",
+          "system_id": "demo_s9_std"
+        }
+      },
+      "classifier_output": {
+        "map_stage": 9,
+        "map_stage_name": "TRANSPARENCY OF THE GUIDE",
+        "p_target_stage": 0.6244,
+        "p_map_stage": 0.6244,
+        "expected_stage": 7.2815,
+        "entropy": 1.4309,
+        "trap_energy": 0.0,
+        "risk_level": "LOW",
+        "alert_color": "GREEN"
+      },
+      "inversion_type": "special",
+      "note": "Dissolution climax. High complexity+tension, minimal stability. Return to Plenara."
+    }
+  ],
+  "trap_payloads": [
+    {
+      "stage_index": 5,
+      "stage_name": "DYNAMO OF WILL",
+      "stage_arc": "bifurcation",
+      "variant": "trap",
+      "nsdt": {
+        "complexity": 5.1,
+        "stability": 3.5,
+        "tension": 5.5,
+        "adaptability": 1.5,
+        "coherence": 4.9
+      },
+      "http_request": {
+        "POST": "/v1/classify",
+        "body": {
+          "complexity": 5.1,
+          "stability": 3.5,
+          "tension": 5.5,
+          "adaptability": 1.5,
+          "coherence": 4.9,
+          "domain": "general",
+          "system_id": "demo_s5_trap"
+        }
+      },
+      "classifier_output": {
+        "map_stage": 5,
+        "map_stage_name": "DYNAMO OF WILL",
+        "p_target_stage": 0.2411,
+        "p_map_stage": 0.2411,
+        "expected_stage": 4.707,
+        "entropy": 2.0658,
+        "trap_energy": 0.0,
+        "risk_level": "LOW",
+        "alert_color": "GREEN"
+      },
+      "inversion_type": "odd",
+      "note": "Dynamo of Will \u2014 STAGNATION TRAP. Low adaptability blocks the bifurcation. Path C (Lock) risk."
+    },
+    {
+      "stage_index": 7,
+      "stage_name": "LENS OF DISTILLATION",
+      "stage_arc": "ascending",
+      "variant": "trap",
+      "nsdt": {
+        "complexity": 7.0,
+        "stability": 1.0,
+        "tension": 9.0,
+        "adaptability": 9.5,
+        "coherence": 1.0
+      },
+      "http_request": {
+        "POST": "/v1/classify",
+        "body": {
+          "complexity": 7.0,
+          "stability": 1.0,
+          "tension": 9.0,
+          "adaptability": 9.5,
+          "coherence": 1.0,
+          "domain": "general",
+          "system_id": "demo_s7_trap"
+        }
+      },
+      "classifier_output": {
+        "map_stage": 9,
+        "map_stage_name": "TRANSPARENCY OF THE GUIDE",
+        "p_target_stage": 0.1261,
+        "p_map_stage": 0.2709,
+        "expected_stage": 6.2776,
+        "entropy": 2.0578,
+        "trap_energy": 0.8,
+        "risk_level": "LOW",
+        "alert_color": "GREEN"
+      },
+      "inversion_type": "odd",
+      "note": "Lens of Distillation \u2014 ISOLATION TRAP. Extreme tension+adaptability, near-zero coherence."
+    },
+    {
+      "stage_index": 8,
+      "stage_name": "VESSEL OF GROUNDING",
+      "stage_arc": "ascending",
+      "variant": "trap",
+      "nsdt": {
+        "complexity": 7.5,
+        "stability": 8.0,
+        "tension": 2.0,
+        "adaptability": 1.5,
+        "coherence": 7.5
+      },
+      "http_request": {
+        "POST": "/v1/classify",
+        "body": {
+          "complexity": 7.5,
+          "stability": 8.0,
+          "tension": 2.0,
+          "adaptability": 1.5,
+          "coherence": 7.5,
+          "domain": "general",
+          "system_id": "demo_s8_trap"
+        }
+      },
+      "classifier_output": {
+        "map_stage": 4,
+        "map_stage_name": "CRUCIBLE OF EQUILIBRIUM",
+        "p_target_stage": 0.0135,
+        "p_map_stage": 0.2381,
+        "expected_stage": 4.1325,
+        "entropy": 2.0339,
+        "trap_energy": 1.0,
+        "risk_level": "LOW",
+        "alert_color": "GREEN"
+      },
+      "inversion_type": "even",
+      "note": "Vessel of Grounding \u2014 ILLUSION OF PERMANENCE. High coherence+stability, low adaptability. 1.45x amplifier."
+    }
+  ]
+}
