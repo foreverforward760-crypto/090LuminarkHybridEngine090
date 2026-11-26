@@ -1,19 +1,21 @@
 # LuminarkHybridEngine — v8.2.0
 
-**Stanfield's Axiom of Perpetuity (SAP) — Production Engine**
-*Created by Richard Stanfield, MAAT (Meridian Axiom Alignment Technologies)*
+**Stanfield's Axiom of Perpetuity (SAP) — AI-assisted software prototype**
+*Conceptual framework and project direction: Richard Stanfield, according to the project owner. Code implementation: AI-generated with human direction and review.*
 
 ---
 
 ## Overview
 
-LuminarkHybridEngine is the production implementation of the **Stanfield Axiom of Perpetuity (SAP)** — a 10-stage torus-cycle framework (0→9→0) for modeling systemic behavior across infrastructure intelligence, organizational behavior, consciousness assessment, and logistics risk.
+LuminarkHybridEngine is an experimental software implementation of the owner's 0-9-0 / Stanfield's Axiom of Perpetuity framework. It applies a ten-stage classification model and related rules to structured inputs. The repository contains several engine builds, domain adapters, synthetic examples, and automated software tests.
 
-This engine operationalizes the full cycle: from **Stage 0 (PLENARA / Void)** through all ten canonical stages to **Stage 9 (TRANSPARENCY OF THE GUIDE)** and back into dissolution — returning the system to primordial potential.
+**Status:** This repository is a research and development prototype. The presence of APIs, tests, sample datasets, and multiple engine builds does not establish production readiness, predictive accuracy, customer deployment, or independent validation. No real-world predictive performance is claimed here.
+
+The framework's conceptual origin is attributed to Richard Stanfield by the project owner. NSDT and other technical mechanisms in the implementation are treated as supporting design and implementation constructs developed during AI-assisted engineering, not as independent origins of the framework.
 
 ---
 
-## Canonical SAP Stage Names (Non-Negotiable)
+## Canonical SAP Stage Names
 
 | Stage | Canonical Name |
 |-------|---------------|
@@ -28,112 +30,66 @@ This engine operationalizes the full cycle: from **Stage 0 (PLENARA / Void)** th
 | 8 | VESSEL OF GROUNDING |
 | 9 | TRANSPARENCY OF THE GUIDE |
 
-> **Constitutional Directive:** These stage names must never be renamed, truncated, simplified, or altered by any AI system or developer. They are canonical constants of the SAP framework.
+These names represent the framework's current terminology and should be preserved unless the framework's originator directs a change.
 
-**Key SAP Constants:**
-- Stage 5 is the only stage with a backward doorway (regression path) and the Middle Path Gateway
-- Stage 8 includes the Illusion of Permanence amplifier of 1.45× (Crystallization Paradox)
-- The torus structure is 0→9→0 (dissolution returns to PLENARA)
-- Tumbling Inversion Principle: Even stages (2,4,6,8) are Physically Stable / Consciously Unstable; Odd stages (1,3,5,7,9) are Physically Unstable / Consciously Stable
+**Framework elements represented in this codebase include:**
+- The 0→9→0 cycle and dissolution concept
+- Stage-specific transition and classification rules
+- Stage 8 trap-related calculations, including the 1.45× value
+- The Tumbling Inversion Principle and related stage interpretations
+
+These are implemented rules and model assumptions. Their software representation does not independently establish that they are empirically validated.
 
 ---
 
 ## Architecture
 
-```
-LuminarkHybridEngine/
-├── luminark/                    # Core engine package
-│   ├── sap_types.py             # SAPStage, NSDTVector, SystemState
-│   ├── inversion_analyzer.py    # Stage detection + trap identification
-│   ├── nsdt_calculator.py       # NSDTBuilder (payload-agnostic)
-│   ├── recalibration.py         # Recalibration logic
-│   ├── dissolution.py           # 0-9-0 cycle closure (Stage 9 → PLENARA)
-│   ├── frequency_calculator.py  # Bio-resonance / acoustic NSDT adapter
-│   ├── unified_field.py         # Unified field computation
-│   ├── engine_factory.py        # Factory layer — all four builds
-│   └── config.py                # Configuration constants
-├── build1_overwatch_strict/     # Industrial/infrastructure build
-├── build2_kairos/               # Therapeutic/temporal build
-├── build3_active_defense/       # High-safety/defense build
-├── build4_unified_field/        # Full unified field build
-├── tests/                       # Full test suite
-├── validation_suite.py          # Synthetic validation suite
-├── verify_imports.py            # Import verification script
-├── MATHEMATICAL_FOUNDATIONS.md  # Mathematical foundations and proofs
-├── INDUSTRIAL_CLASSIFIERS.md    # Industrial-grade Stage 6-8 classifiers
-└── TUMBLING_INVERSION_v8.2.md   # Full Tumbling Inversion Principle documentation
-```
+The repository contains:
+- `luminark/` — shared engine types, classification, calculations, adapters, and supporting logic
+- `build1_overwatch_strict/` — industrial/infrastructure-oriented prototype
+- `build2_kairos/` — therapeutic/temporal-oriented prototype
+- `build3_active_defense/` — high-safety/defense-oriented prototype
+- `build4_unified_field/` — exploratory combined build
+- `tests/` — automated software tests
+- `validation_suite.py` — synthetic-input validation harness
+- `data/` and `results/` — datasets and generated classifications whose provenance and methodology require separate review
 
 ---
 
 ## Four Engine Builds
 
-| Build | Preset | Use Case |
-|-------|--------|----------|
-| `overwatch` | `industrial_strict` | Infrastructure monitoring, logistics, FMCSA risk |
-| `kairos` | `therapeutic_kairos` | Consciousness assessment, HR tech, Anubis platform |
-| `defense` | `high_safety` | High-stakes safety environments |
-| `unified` | `exploratory` | Full SAP research and development |
+| Build | Intended exploration area |
+|-------|----------------------------|
+| `overwatch` | Infrastructure monitoring and logistics data |
+| `kairos` | Therapeutic, coaching, and temporal applications |
+| `defense` | Safety-oriented analysis |
+| `unified` | Research and development |
+
+These are intended use areas, not claims of validated suitability for those domains. In particular, therapeutic, medical, safety, and infrastructure use requires domain-expert review and independent validation before operational use.
 
 ---
 
-## Quick Start
+## Example
 
-```python
-from luminark import EngineFactory, NSDTBuilder, InversionAnalyzer
-
-# Initialize the industrial/infrastructure build
-engine = EngineFactory.create('overwatch')
-
-# Build an NSDT vector from FMCSA + ELD data
-nsdt = NSDTBuilder.from_fmcsa_and_eld(
-    fmcsa_data={"violation_count": 3, "oos_rate": 0.12, "crash_rate": 0.02},
-    eld_data={"drive_remaining": 8.0, "shift_remaining": 10.0, "violations": 1}
-)
-
-# Run stage analysis
-state = InversionAnalyzer.compute_stage(nsdt)
-print(f"Stage: {state.stage}, Action: {state.recommended_action}")
-```
-
-```python
-from luminark import FrequencyAdapter, InversionAnalyzer
-
-# Analyze bio-resonance / voice frequency
-nsdt = FrequencyAdapter.from_frequency_metrics({
-    "dominant_freq_hz": 432.0,
-    "harmonic_alignment": 0.9,
-    "amplitude_variance": 0.2,
-    "signal_to_noise_db": 40.0
-})
-state = InversionAnalyzer.compute_stage(nsdt)
-print(state.stage, state.unified_field_value)
-```
+The code includes adapters that map supplied data into an NSDT vector and apply the repository's stage-classification rules. Example inputs are illustrative. They should not be treated as actual carrier-risk assessments, clinical assessments, or measured biological resonance.
 
 ---
 
-## The 0-9-0 Dissolution Cycle
+## Tests and Validation
 
-When a system reaches Stage 9 (TRANSPARENCY OF THE GUIDE) with:
-- Coherence ≥ 95%
-- Adaptability ≥ 80%
-- Tension ≤ 20%
-
-The `DissolutionEngine` triggers a return to **Stage 0 (PLENARA)** — resetting the NSDT vector to primordial neutral potential and completing the torus cycle.
-
----
-
-## Running Tests
+Run the software tests with:
 
 ```bash
 pytest tests/ -v
 ```
 
-## Verifying Imports
+The repository also includes synthetic validation scripts. Passing unit or synthetic tests establishes only that selected code paths behave as expected for the tested inputs. It does not establish real-world accuracy, predictive validity, clinical efficacy, or production reliability.
 
-```bash
-python verify_imports.py
-```
+---
+
+## Development and Attribution
+
+The project owner states that the underlying concepts and framework originated with him, while AI systems generated the code and suggested technical mechanisms used to implement those concepts. This README records that account; it is not a legal determination of copyright ownership or inventorship. Third-party dependencies, licenses, AI service terms, and contribution history must be reviewed before commercial transfer or licensing.
 
 ---
 
@@ -141,12 +97,9 @@ python verify_imports.py
 
 | Version | Description |
 |---------|-------------|
-| v8.2.0 | Full Tumbling Inversion Principle for Stages 6-8: Conductor's Paradox, Individuation Crucible, Crystallization Paradox, Gratitude Mechanism |
-| v8.1.0 | Industrial-grade Stage 6-8 classifiers, factory layer, frequency adapter, 0-9-0 dissolution |
-| v8.0.0 | Unified field engine, four-build architecture |
+| v8.2.0 | Expanded stage interpretations and supporting engine logic |
+| v8.1.0 | Added classifiers, factory layer, frequency adapter, and dissolution logic |
+| v8.0.0 | Unified field engine and four-build structure |
 | v1.0.0 | Initial SAP core types and inversion analyzer |
 
----
-
-*© Richard Stanfield / MAAT — Meridian Axiom Alignment Technologies*
-*Contact: LuminarkMeridian@gmail.com*
+*Project contact: LuminarkMeridian@gmail.com*
